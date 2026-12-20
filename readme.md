@@ -1,44 +1,135 @@
-![WINDASH HUD](./assets/logo.png)
+![WINDASH HUD](./assets/banner.png)
 
 ---
 
-My TF2 HUD, built on top of [FRAGMENTHUD](https://github.com/leadscales/fragmenthud) 0.19.4 by [leadscales](https://github.com/leadscales) with lots of 🐦🐦🐦. All the credit for the base design goes to them. This version is recoloured gold on black and grey, with the config scripts and the customize menu taken out. Drop it in `custom/` and play, nothing to set up.
+My TF2 HUD, built on top of [FRAGMENTHUD](https://github.com/leadscales/fragmenthud) 0.19.4 by [leadscales](https://github.com/leadscales) with lots of 🐦🐦🐦. All the credit for the base design goes to them. There are five versions of it now, one per character. It's the same HUD in all of them, they just change the colours, the fonts, a few panel details and who shows up on the main menu. I took out the config scripts and the customize menu, so you just pick one, drop it in `custom/` and play.
 
 # Editions
 
-Five editions, same HUD underneath. Each one has its own colours, fonts, panel strokes and a character on the main menu.
-
-| Edition | Colours | HUD fonts | Character texture |
+| Edition | Colours | Fonts | Zip |
 |:-|:-|:-|:-|
-| Holiday | `#FFCC28` | JetBrains Mono, Inter, Courier Prime | `materials/vgui/replay/thumbnails/holiday_char.vtf` |
-| Melody | `#E84A7A` `#B4E048` | Rubik, Permanent Marker | `materials/vgui/replay/thumbnails/melody_char.vtf` |
-| Rivu | `#D83E3E` `#BB8761` | Hammersmith One, Lato, Proza Libre | `materials/vgui/replay/thumbnails/rivu_char.vtf` |
-| Masu | `#D86F38` `#3AC28F` | Chakra Petch | `materials/vgui/replay/thumbnails/masu_char.vtf` |
-| Vallkyos | `#A67EE2` `#D4F068` | Space Grotesk | `materials/vgui/replay/thumbnails/vallkyos_char.vtf` |
+| [Holiday](#holiday) | `#FFCC28` | JetBrains Mono, Inter, Courier Prime | `windashhud-holiday.zip` |
+| [Masu](#masu) | `#D86F38` `#3AC28F` | Chakra Petch | `windashhud-masu.zip` |
+| [Melody](#melody) | `#E84A7A` `#B4E048` | Rubik, Permanent Marker | `windashhud-melody.zip` |
+| [Rivu](#rivu) | `#D83E3E` `#BB8761` | Hammersmith One, Lato, Proza Libre | `windashhud-rivu.zip` |
+| [Vallkyos](#vallkyos) | `#A67EE2` `#D4F068` | Space Grotesk | `windashhud-vallkyos.zip` |
 
-- **Holiday**: gold, monospace numbers, thin strokes. The original look.
-- **Melody**: pink and lime, lime health, hard offset shadows on the numbers and on the main menu panel.
-- **Rivu**: crimson on a warm dark surface, tan hairlines under health and ammo.
-- **Masu**: copper with emerald health and Uber, thick strokes, tinted panels.
-- **Vallkyos**: lavender on midnight, lime for buffs and overheal.
+## Holiday
 
-Character textures are 2048×2048 BGRA8888 with alpha. To swap one, replace the `.vtf` in that edition's folder and keep the name.
+![Holiday edition](./assets/editions/holiday/banner.png)
 
-|||
-|:-:|:-:|
-|![Holiday](./assets/editions/holiday/menu.jpg)|![Melody](./assets/editions/melody/menu.jpg)|
-|![Rivu](./assets/editions/rivu/menu.jpg)|![Masu](./assets/editions/masu/menu.jpg)|
-|![Vallkyos](./assets/editions/vallkyos/menu.jpg)||
+Gold and black, monospace numbers, thin lines. This one is the closest to how WINDASH looked before.
 
-# Screenshots
-
-![Main menu](./assets/menu.jpg)
+![Holiday main menu](./assets/editions/holiday/menu.jpg)
 
 |||
 |:-:|:-:|
-|![HUD](./assets/hud.jpg)|![Scoreboard](./assets/scoreboard.jpg)|
-|![Call vote](./assets/vote.jpg)|![Team select](./assets/teams.jpg)|
-|![Pause menu](./assets/menu_ingame.jpg)|![MOTD](./assets/motd.jpg)|
+|![Holiday HUD](./assets/editions/holiday/hud.jpg)|![Holiday scoreboard](./assets/editions/holiday/scoreboard.jpg)|
+|![Holiday call vote](./assets/editions/holiday/vote.jpg)|![Holiday pause menu](./assets/editions/holiday/menu_ingame.jpg)|
+
+<details>
+<summary>More Holiday screenshots</summary>
+
+|||
+|:-:|:-:|
+|![Holiday team select](./assets/editions/holiday/teams.jpg)|![Holiday class select](./assets/editions/holiday/classes.jpg)|
+|![Holiday MOTD](./assets/editions/holiday/motd.jpg)||
+
+</details>
+
+## Masu
+
+![Masu edition](./assets/editions/masu/banner.png)
+
+Copper with green health and Über, thicker lines and warmer panels.
+
+![Masu main menu](./assets/editions/masu/menu.jpg)
+
+|||
+|:-:|:-:|
+|![Masu HUD](./assets/editions/masu/hud.jpg)|![Masu scoreboard](./assets/editions/masu/scoreboard.jpg)|
+|![Masu call vote](./assets/editions/masu/vote.jpg)|![Masu pause menu](./assets/editions/masu/menu_ingame.jpg)|
+
+<details>
+<summary>More Masu screenshots</summary>
+
+|||
+|:-:|:-:|
+|![Masu team select](./assets/editions/masu/teams.jpg)|![Masu class select](./assets/editions/masu/classes.jpg)|
+|![Masu MOTD](./assets/editions/masu/motd.jpg)||
+
+</details>
+
+## Melody
+
+![Melody edition](./assets/editions/melody/banner.png)
+
+Pink and lime. Health is lime, low health and low ammo go pink, and the numbers and the menu panel get a hard shadow.
+
+![Melody main menu](./assets/editions/melody/menu.jpg)
+
+|||
+|:-:|:-:|
+|![Melody HUD](./assets/editions/melody/hud.jpg)|![Melody scoreboard](./assets/editions/melody/scoreboard.jpg)|
+|![Melody call vote](./assets/editions/melody/vote.jpg)|![Melody pause menu](./assets/editions/melody/menu_ingame.jpg)|
+
+<details>
+<summary>More Melody screenshots</summary>
+
+|||
+|:-:|:-:|
+|![Melody team select](./assets/editions/melody/teams.jpg)|![Melody class select](./assets/editions/melody/classes.jpg)|
+|![Melody MOTD](./assets/editions/melody/motd.jpg)||
+
+</details>
+
+## Rivu
+
+![Rivu edition](./assets/editions/rivu/banner.png)
+
+Red on a warm dark background, with a thin tan line under health and ammo.
+
+![Rivu main menu](./assets/editions/rivu/menu.jpg)
+
+|||
+|:-:|:-:|
+|![Rivu HUD](./assets/editions/rivu/hud.jpg)|![Rivu scoreboard](./assets/editions/rivu/scoreboard.jpg)|
+|![Rivu call vote](./assets/editions/rivu/vote.jpg)|![Rivu pause menu](./assets/editions/rivu/menu_ingame.jpg)|
+
+<details>
+<summary>More Rivu screenshots</summary>
+
+|||
+|:-:|:-:|
+|![Rivu team select](./assets/editions/rivu/teams.jpg)|![Rivu class select](./assets/editions/rivu/classes.jpg)|
+|![Rivu MOTD](./assets/editions/rivu/motd.jpg)||
+
+</details>
+
+## Vallkyos
+
+![Vallkyos edition](./assets/editions/vallkyos/banner.png)
+
+Lavender on dark purple, with lime for buffs and overheal.
+
+![Vallkyos main menu](./assets/editions/vallkyos/menu.jpg)
+
+|||
+|:-:|:-:|
+|![Vallkyos HUD](./assets/editions/vallkyos/hud.jpg)|![Vallkyos scoreboard](./assets/editions/vallkyos/scoreboard.jpg)|
+|![Vallkyos call vote](./assets/editions/vallkyos/vote.jpg)|![Vallkyos pause menu](./assets/editions/vallkyos/menu_ingame.jpg)|
+
+<details>
+<summary>More Vallkyos screenshots</summary>
+
+|||
+|:-:|:-:|
+|![Vallkyos team select](./assets/editions/vallkyos/teams.jpg)|![Vallkyos class select](./assets/editions/vallkyos/classes.jpg)|
+|![Vallkyos MOTD](./assets/editions/vallkyos/motd.jpg)||
+
+</details>
+
+If you want a different character on the menu, swap the `.vtf` in that edition's folder and keep the file name. Mine are 2048×2048 BGRA8888 with alpha.
 
 # Install
 
@@ -63,15 +154,15 @@ Nothing goes in `tf/cfg`. Restart the game after installing or updating, the mai
 
 # Changes from FRAGMENTHUD
 
-- Gold accents instead of blue. BLU team colours, item quality colours and the green/red status colours are unchanged.
+- Five editions instead of the blue theme, each with its own colours and fonts. Team colours and item quality colours stay the same.
 - No `cfg/`, `dev/`, `extd/` or `user/`. No customize menu, first-run popup, link buttons or "Fix Issues" button.
-- Main menu uses Fry BG (muted version) by [slumberditch](https://gamebanana.com/members/4714365) and my oc's art by [TheRabbitsito](https://x.com/TheRabbitsito) in place of the mercs, also during holidays.
+- Main menu uses Fry BG (muted version) by [slumberditch](https://gamebanana.com/members/4714365) and each edition's character in place of the mercs, also during holidays.
 - ConTracker colours from Full Halloween Theme, casual medals from Fixed Casual medals.
 - Scoreboard shows the casual level badge next to the avatar.
 - Party slots show a spinner while an invite is pending.
 - Rank panel XP is a thin line under the panel.
 - Vote menu (call vote dialog and the in-game vote panels) matches the rest of the HUD.
-- Yellow hitmarker with a thin dark outline. It doesn't touch the crosshair.
+- Hitmarker in the edition's colour with a thin dark outline. It doesn't touch the crosshair.
 - Target ID shows the Steam avatar left of the player name.
 - Fixes: letters replaced by icon scraps in dialogs (quit menu), health panel off-screen on first load, overtime label pulsing every frame, stale/grey backdrop on the team and class menus.
 
@@ -80,7 +171,7 @@ Nothing goes in `tf/cfg`. Restart the game after installing or updating, the mai
 - The target ID avatar needs `tf_hud_target_id_show_avatars 1`. The default (2) only shows friends, and bots have no avatar.
 - To pick which maps show on the menu, edit `scripts/chapterbackgrounds.txt` and keep the entries numbered in order.
 - With more than 12 players on a team the scoreboard can scroll, and TF2 leaves the casual medals of rows scrolled off the top drawn above the list. That's a game bug the HUD can't clip. `tf_scoreboard_mouse_mode 2` (the default) resets the scroll every time the scoreboard opens.
-- Made and tested at 1920×1080.
+- Made and tested at 1920×1080. The screenshots were taken at 2560×1440.
 
 # Building
 
@@ -96,11 +187,11 @@ The zips land in `dist/`.
 # Credits
 
 - [leadscales](https://github.com/leadscales) for [FRAGMENTHUD](https://github.com/leadscales/fragmenthud). This HUD is their work with my changes on top, go give it a star.
-- [TheRabbitsito](https://x.com/TheRabbitsito) for the character art on the main menu.
+- [TheRabbitsito](https://x.com/TheRabbitsito) for the Holiday art.
 - slumberditch for [Fry BG - Stylish Backgrounds](https://gamebanana.com/mods/612873).
 - Prof. Prostate for the ConTracker look from [Full Halloween Theme](https://gamebanana.com/mods/623876).
 - AGoJyt for [Fixed Casual medals](https://gamebanana.com/mods/639303).
-- RIVU for the Rivu art.
+- Melody is [@h0l1_melody](https://x.com/h0l1_melody), Masu is [@M_4_S_U](https://x.com/M_4_S_U), Rivu is [@RivuArts](https://x.com/RivuArts) and Vallkyos is [@Vallkyos](https://x.com/Vallkyos). Thanks for letting me put you in the HUD!
 - Fonts: JetBrains Mono, Inter, Courier Prime, Rubik, Hammersmith One, Lato, Proza Libre, Chakra Petch and Space Grotesk (OFL), Permanent Marker (Apache-2.0).
 - Valve for everything in `base/stock/`.
 
