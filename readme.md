@@ -46,7 +46,7 @@ Nothing goes in `tf/cfg`. Restart the game after installing or updating, the mai
 - Vote menu (call vote dialog and the in-game vote panels) matches the rest of the HUD.
 - Yellow hitmarker with a thin dark outline. It doesn't touch the crosshair.
 - Target ID shows the Steam avatar left of the player name.
-- Fixes: health panel off-screen on first load, overtime label pulsing every frame, stale/grey backdrop on the team and class menus.
+- Fixes: letters replaced by icon scraps in dialogs (quit menu), health panel off-screen on first load, overtime label pulsing every frame, stale/grey backdrop on the team and class menus.
 
 # Notes
 
