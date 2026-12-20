@@ -187,11 +187,12 @@ The zips land in `dist/`.
 # Credits
 
 - [leadscales](https://github.com/leadscales) for [FRAGMENTHUD](https://github.com/leadscales/fragmenthud). This HUD is their work with my changes on top, go give it a star.
-- [TheRabbitsito](https://x.com/TheRabbitsito) for the Holiday art.
 - slumberditch for [Fry BG - Stylish Backgrounds](https://gamebanana.com/mods/612873).
 - Prof. Prostate for the ConTracker look from [Full Halloween Theme](https://gamebanana.com/mods/623876).
 - AGoJyt for [Fixed Casual medals](https://gamebanana.com/mods/639303).
-- Melody is [@h0l1_melody](https://x.com/h0l1_melody), Masu is [@M_4_S_U](https://x.com/M_4_S_U), Rivu is [@RivuArts](https://x.com/RivuArts) and Vallkyos is [@Vallkyos](https://x.com/Vallkyos). Thanks for letting me put you in the HUD!
+- Art: [RivuArts](https://x.com/RivuArts) drew Rivu, Masu and Melody, [TheRabbitsito](https://x.com/TheRabbitsito) drew Holiday, [ArthurLeafy](https://x.com/ArthurLeafyNSFW) drew the Vallkyos menu art and [LuluKaju](https://x.com/LuluKaju) made the banner.
+- The characters: Melody is [@h0l1_melody](https://x.com/h0l1_melody), Masu is [@M_4_S_U](https://x.com/M_4_S_U), Rivu is [@RivuArts](https://x.com/RivuArts) and Vallkyos is [@Vallkyos](https://x.com/Vallkyos). Thanks for letting me put you in the HUD!
+- **The characters and all the art belong to their owners. Please don't take, edit or repost them without asking first.**
 - Fonts: JetBrains Mono, Inter, Courier Prime, Rubik, Hammersmith One, Lato, Proza Libre, Chakra Petch and Space Grotesk (OFL), Permanent Marker (Apache-2.0).
 - Valve for everything in `base/stock/`.
 
