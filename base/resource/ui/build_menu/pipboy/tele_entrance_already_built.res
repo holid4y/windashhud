@@ -1,14 +1,3 @@
-#base "base_already_built.res"
-
-"Resource/UI/build_menu/tele_entrance_already_built.res"
-{
-	"ItemNameLabel"
-	{	
-		"labelText"		"#TF_Object_tele_entrance_360"
-	}
-	
-	"NumberLabel"
-	{	
-		"labelText"		"3"
-	}
-}
+#base "../../../../edition/resource/ui/build_menu/pipboy/tele_entrance_already_built.res"
+#base "../../../../frag/resource/ui/build_menu/pipboy/tele_entrance_already_built.res"
+#base "../../../../stock/resource/ui/build_menu/pipboy/tele_entrance_already_built.res"

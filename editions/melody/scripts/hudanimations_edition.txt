@@ -1,0 +1,19 @@
+event HudHealthBonusPulseStop
+{
+    Animate    PlayerStatusHealthValue    FgColor    FragSecondary100    Linear    0.0    0.1
+    Animate    PlayerStatusHealthIcon     FgColor    FragSecondary100    Linear    0.0    0.1
+    Animate    PlayerStatusHealthIcon     BgColor    Blank             Linear    0.0    0.1
+    Animate    NeutralStroke              Alpha      255               Linear    0.0    0.1
+    Animate    OverhealStroke             Alpha      0                 Linear    0.0    0.1
+    Animate    HurtStroke                 Alpha      0                 Linear    0.0    0.1
+}
+
+event HudHealthDyingPulseStop
+{
+    Animate    PlayerStatusHealthValue    FgColor    FragSecondary100    Linear    0.0    0.1
+    Animate    PlayerStatusHealthIcon     FgColor    FragSecondary100    Linear    0.0    0.1
+    Animate    PlayerStatusHealthIcon     BgColor    Blank             Linear    0.0    0.1
+    Animate    NeutralStroke              Alpha      255               Linear    0.0    0.1
+    Animate    OverhealStroke             Alpha      0                 Linear    0.0    0.1
+    Animate    HurtStroke                 Alpha      0                 Linear    0.0    0.1
+}

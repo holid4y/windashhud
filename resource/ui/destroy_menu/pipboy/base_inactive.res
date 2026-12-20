@@ -1,2 +1,0 @@
-#base "../../../../frag/resource/ui/destroy_menu/pipboy/base_inactive.res"
-#base "../../../../base/resource/ui/destroy_menu/pipboy/base_inactive.res"

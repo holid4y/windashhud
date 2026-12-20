@@ -1,14 +1,3 @@
-#base "base_unavailable_teleport_target.res"
-
-"Resource/UI/build_menu/dispenser_unavailable.res"
-{
-	"ItemNameLabel"
-	{	
-		"labelText"		"#Hud_Menu_Teleport_Base"
-	}
-	
-	"NumberLabel"
-	{	
-		"labelText"		"1"
-	}
-}
+#base "../../../edition/resource/ui/build_menu/eureka_target_home_unavail.res"
+#base "../../../frag/resource/ui/build_menu/eureka_target_home_unavail.res"
+#base "../../../stock/resource/ui/build_menu/eureka_target_home_unavail.res"

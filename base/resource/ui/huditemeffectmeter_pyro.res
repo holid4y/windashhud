@@ -1,10 +1,3 @@
-#base "HudItemEffectMeter.res"
-
-"Resource/UI/HudItemEffectMeter_Pyro.res"
-{
-	HudItemEffectMeter
-	{
-		"fieldName"		"HudItemEffectMeter"
-		"xpos"			"r214"
-	}
-}
+#base "../../edition/resource/ui/huditemeffectmeter_pyro.res"
+#base "../../frag/resource/ui/huditemeffectmeter_pyro.res"
+#base "../../stock/resource/ui/huditemeffectmeter_pyro.res"

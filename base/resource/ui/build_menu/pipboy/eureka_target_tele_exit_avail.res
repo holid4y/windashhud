@@ -1,19 +1,3 @@
-#base "base_active_teleport_target.res"
-
-"Resource/UI/build_menu/tele_exit_active.res"
-{
-	"ItemNameLabel"
-	{	
-		"labelText"		"#TF_Object_Tele_Exit_360"
-	}
-	
-	"BuildingIcon"	
-	{
-		"icon"			"hud_menu_tele_exit_build"
-	}
-	
-	"NumberLabel"
-	{	
-		"labelText"		"2"
-	}
-}
+#base "../../../../edition/resource/ui/build_menu/pipboy/eureka_target_tele_exit_avail.res"
+#base "../../../../frag/resource/ui/build_menu/pipboy/eureka_target_tele_exit_avail.res"
+#base "../../../../stock/resource/ui/build_menu/pipboy/eureka_target_tele_exit_avail.res"

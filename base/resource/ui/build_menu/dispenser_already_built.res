@@ -1,14 +1,3 @@
-#base "base_already_built.res"
-
-"Resource/UI/build_menu/dispenser_already_built.res"
-{
-	"ItemNameLabel"
-	{	
-		"labelText"		"#TF_Object_dispenser"
-	}
-	
-	"NumberLabel"
-	{	
-		"labelText"		"2"
-	}
-}
+#base "../../../edition/resource/ui/build_menu/dispenser_already_built.res"
+#base "../../../frag/resource/ui/build_menu/dispenser_already_built.res"
+#base "../../../stock/resource/ui/build_menu/dispenser_already_built.res"

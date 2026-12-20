@@ -1,14 +1,3 @@
-#base "base_cant_afford.res"
-
-"Resource/UI/build_menu/dispenser_cant_afford.res"
-{
-	"ItemNameLabel"
-	{	
-		"labelText"		"#TF_Object_dispenser"
-	}
-	
-	"NumberLabel"
-	{	
-		"labelText"		"2"
-	}
-}
+#base "../../../edition/resource/ui/build_menu/dispenser_cant_afford.res"
+#base "../../../frag/resource/ui/build_menu/dispenser_cant_afford.res"
+#base "../../../stock/resource/ui/build_menu/dispenser_cant_afford.res"

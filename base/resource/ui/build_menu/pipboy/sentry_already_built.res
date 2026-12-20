@@ -1,15 +1,3 @@
-#base "base_already_built.res"
-
-"Resource/UI/build_menu/sentry_already_built.res"
-{
-	"ItemNameLabel"
-	{	
-		"labelText"		"#TF_Object_Sentry"
-		"labelText_lodef"		"#TF_Object_Sentry_360"
-	}
-	
-	"NumberLabel"
-	{	
-		"labelText"		"1"
-	}
-}
+#base "../../../../edition/resource/ui/build_menu/pipboy/sentry_already_built.res"
+#base "../../../../frag/resource/ui/build_menu/pipboy/sentry_already_built.res"
+#base "../../../../stock/resource/ui/build_menu/pipboy/sentry_already_built.res"
