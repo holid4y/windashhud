@@ -2,7 +2,7 @@
 
 ---
 
-My TF2 HUD, built on top of [FRAGMENTHUD](https://github.com/leadscales/fragmenthud) 0.19.4 by [leadscales](https://github.com/leadscales) with lots of 🐦🐦🐦. All the credit for the base design goes to them. There are five versions of it now, one per character. It's the same HUD in all of them, they just change the colours, the fonts, a few panel details and who shows up on the main menu. I took out the config scripts and the customize menu, so you just pick one, drop it in `custom/` and play.
+My TF2 HUD, built on top of [FRAGMENTHUD](https://github.com/leadscales/fragmenthud) 0.19.4 by [leadscales](https://github.com/leadscales) with lots of 🐦🐐🦨🦊🦦. All the credit for the base design goes to them. There are five versions of it now, one per character. It's the same HUD in all of them, they just change the colours, the fonts, a few panel details and who shows up on the main menu. I took out the config scripts and the customize menu, so you just pick one, drop it in `custom/` and play.
 
 # Editions
 
