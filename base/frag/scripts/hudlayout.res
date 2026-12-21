@@ -29,7 +29,7 @@
                 "ypos"              "0"
                 "wide"              "f0"
                 "tall"              "5"
-                "bgcolor_override"  "255 204 40 8"
+                "bgcolor_override"  "FragPrimary03"
             }
             "B"
             {
@@ -39,7 +39,7 @@
                 "ypos"              "rs1"
                 "wide"              "f0"
                 "tall"              "5"
-                "bgcolor_override"  "255 204 40 8"
+                "bgcolor_override"  "FragPrimary03"
             }
             "L"
             {
@@ -49,7 +49,7 @@
                 "ypos"              "0"
                 "wide"              "5"
                 "tall"              "f0"
-                "bgcolor_override"  "255 204 40 8"
+                "bgcolor_override"  "FragPrimary03"
             }
             "R"
             {
@@ -59,7 +59,7 @@
                 "ypos"              "0"
                 "wide"              "5"
                 "tall"              "f0"
-                "bgcolor_override"  "255 204 40 8"
+                "bgcolor_override"  "FragPrimary03"
             }
         }
 

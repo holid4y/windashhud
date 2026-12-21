@@ -167,6 +167,48 @@
         "LighterRed"                  "255 80 64 255"
         "HudProgressBarInActive"      "108 61 36 255"
         "MatchmakingMenuItemBackgroundActive" "108 61 36 255"
+        "FragRed100"                  "224 86 58 255"
+        "FragBlu100"                  "58 194 143 255"
+        "FragRed80"                   "224 86 58 204"
+        "FragBlu80"                   "58 194 143 204"
+        "FragRed60"                   "224 86 58 153"
+        "FragBlu60"                   "58 194 143 153"
+        "FragRed40"                   "224 86 58 102"
+        "FragBlu40"                   "58 194 143 102"
+        "FragRed20"                   "224 86 58 51"
+        "FragBlu20"                   "58 194 143 51"
+        "FragRed10"                   "224 86 58 26"
+        "FragBlu10"                   "58 194 143 26"
+        "FragRed05"                   "224 86 58 13"
+        "FragBlu05"                   "58 194 143 13"
+        "FragRed04"                   "224 86 58 10"
+        "FragBlu04"                   "58 194 143 10"
+        "FragRed03"                   "224 86 58 8"
+        "FragBlu03"                   "58 194 143 8"
+        "FragRed02"                   "224 86 58 5"
+        "FragBlu02"                   "58 194 143 5"
+        "FragRed01"                   "224 86 58 3"
+        "FragBlu01"                   "58 194 143 3"
+        "Red"                         "224 86 58 153"
+        "RedSolid"                    "224 86 58 255"
+        "HUDRedTeam"                  "224 86 58 102"
+        "HUDBlueTeam"                 "58 194 143 102"
+        "HUDRedTeamSolid"             "224 86 58 255"
+        "HUDBlueTeamSolid"            "58 194 143 255"
+        "TeamRed"                     "224 86 58 255"
+        "TeamBlue"                    "58 194 143 255"
+        "DisguiseMenuIconRed"         "224 86 58 255"
+        "DisguiseMenuIconBlue"        "58 194 143 255"
+        "PartyMember1_80"             "216 111 56 204"
+        "PartyMember1_60"             "216 111 56 153"
+        "PartyMember1_40"             "216 111 56 102"
+        "PartyMember1_20"             "216 111 56 51"
+        "PartyMember1_10"             "216 111 56 26"
+        "PartyMember1_05"             "216 111 56 13"
+        "PartyMember1_04"             "216 111 56 10"
+        "PartyMember1_03"             "216 111 56 8"
+        "PartyMember1_02"             "216 111 56 5"
+        "PartyMember1_01"             "216 111 56 3"
         "EditionShadow"               "8 8 8 255"
     }
     "Fonts"
@@ -240,9 +282,9 @@
         {
             "1"
             {
-                "name"                        "Chakra Petch"
-                "tall"                        "39"
-                "weight"                      "700"
+                "name"                        "Knewave"
+                "tall"                        "36"
+                "weight"                      "400"
                 "antialias"                   "1"
             }
         }
@@ -250,9 +292,9 @@
         {
             "1"
             {
-                "name"                        "Chakra Petch"
-                "tall"                        "17"
-                "weight"                      "700"
+                "name"                        "Knewave"
+                "tall"                        "22"
+                "weight"                      "400"
                 "antialias"                   "1"
             }
         }
@@ -263,6 +305,11 @@
         {
             "font"                        "resource/fonts/chakrapetch-bold.ttf"
             "name"                        "Chakra Petch"
+        }
+        "41"
+        {
+            "font"                        "resource/fonts/knewave-regular.ttf"
+            "name"                        "Knewave"
         }
     }
 }

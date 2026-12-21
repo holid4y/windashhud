@@ -998,7 +998,7 @@
                 "name"          "Infortress-Medium"
                 "tall"          "14"
                 "weight"        "500"
-                "range"         "0x0000 0x007F"
+                "range"         "0x0000 0x017F"
                 "antialias"     "1"
                 "additive"      "0"
             }
@@ -1010,7 +1010,7 @@
                 "name"          "Infortress-Medium"
                 "tall"          "20"
                 "weight"        "500"
-                "range"         "0x0000 0x007F"
+                "range"         "0x0000 0x017F"
                 "antialias"     "1"
                 "additive"      "0"
             }
@@ -1024,7 +1024,7 @@
                 "tall_hidef"        "20"
                 "tall_lodef"        "20"
                 "weight"            "500"
-                "range"             "0x0000 0x007F"
+                "range"             "0x0000 0x017F"
                 "antialias"         "1"
                 "additive"          "0"
             }
@@ -1036,7 +1036,7 @@
                 "name"          "Infortress-Medium"
                 "tall"          "14"
                 "weight"        "500"
-                "range"         "0x0000 0x007F"
+                "range"         "0x0000 0x017F"
                 "antialias"     "1"
                 "additive"      "0"
             }
@@ -1048,7 +1048,7 @@
                 "name"          "Infortress-Medium"
                 "tall"          "20"
                 "weight"        "500"
-                "range"         "0x0000 0x007F"
+                "range"         "0x0000 0x017F"
                 "antialias"     "1"
                 "additive"      "0"
             }
@@ -1062,7 +1062,7 @@
                 "tall_hidef"        "22"
                 "tall_lodef"        "22"
                 "weight"            "500"
-                "range"             "0x0000 0x007F"
+                "range"             "0x0000 0x017F"
                 "antialias"         "1"
                 "additive"          "0"
             }
@@ -1136,7 +1136,7 @@
                 "name"          "Infortress-Medium"
                 "tall"          "36"
                 "weight"        "500"
-                "range"         "0x0000 0x007F"
+                "range"         "0x0000 0x017F"
                 "antialias"     "1"
                 "additive"      "0"
             }
@@ -2112,7 +2112,7 @@
                 "name"          "Infortress-Medium"
                 "tall"          "15"
                 "weight"        "500"
-                "range"         "0x0000 0x007F"
+                "range"         "0x0000 0x017F"
                 "antialias"     "1"
                 "additive"      "0"
             }

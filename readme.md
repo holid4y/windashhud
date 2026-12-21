@@ -9,7 +9,7 @@ My TF2 HUD, built on top of [FRAGMENTHUD](https://github.com/leadscales/fragment
 | Edition | Colours | Fonts | Zip |
 |:-|:-|:-|:-|
 | [Holiday](#holiday) | `#FFCC28` | JetBrains Mono, Inter, Courier Prime | `windashhud-holiday.zip` |
-| [Masu](#masu) | `#D86F38` `#3AC28F` | Chakra Petch | `windashhud-masu.zip` |
+| [Masu](#masu) | `#D86F38` `#3AC28F` | Chakra Petch, Knewave | `windashhud-masu.zip` |
 | [Melody](#melody) | `#E84A7A` `#B4E048` | Rubik, Permanent Marker | `windashhud-melody.zip` |
 | [Rivu](#rivu) | `#D83E3E` `#BB8761` | Hammersmith One, Lato, Proza Libre | `windashhud-rivu.zip` |
 | [Vallkyos](#vallkyos) | `#A67EE2` `#D4F068` | Space Grotesk | `windashhud-vallkyos.zip` |
@@ -133,7 +133,7 @@ If you want a different character on the menu, swap the `.vtf` in that edition's
 
 # Install
 
-Grab the zip of the edition you want, extract it and move the folder into `tf/custom/`. Install only one edition at a time and take any other HUD out of `custom/` first.
+Grab the zip of the edition you want, extract it and move the folder into `tf/custom/`. Install only one edition at a time and take any other HUD out of `custom/` first, older WINDASH HUD folders (`windashhud`, `windashhud-main`) included. A leftover folder takes over the menus and the colours.
 
 ```
 tf/
@@ -154,7 +154,7 @@ Nothing goes in `tf/cfg`. Restart the game after installing or updating, the mai
 
 # Changes from FRAGMENTHUD
 
-- Five editions instead of the blue theme, each with its own colours and fonts. Team colours and item quality colours stay the same.
+- Five editions instead of the blue theme, each with its own colours and fonts. RED and BLU follow the edition too. Item quality colours stay the same.
 - No `cfg/`, `dev/`, `extd/` or `user/`. No customize menu, first-run popup, link buttons or "Fix Issues" button.
 - Main menu uses Fry BG (muted version) by [slumberditch](https://gamebanana.com/members/4714365) and each edition's character in place of the mercs, also during holidays.
 - ConTracker colours from Full Halloween Theme, casual medals from Fixed Casual medals.
@@ -193,7 +193,7 @@ The zips land in `dist/`.
 - Art: [RivuArts](https://x.com/RivuArts) drew Rivu, Masu and Melody, [TheRabbitsito](https://x.com/TheRabbitsito) drew Holiday, [ArthurLeafy](https://x.com/ArthurLeafyNSFW) drew the Vallkyos menu art and [LuluKaju](https://x.com/LuluKaju) made the banner.
 - The characters: Melody is [@h0l1_melody](https://x.com/h0l1_melody), Masu is [@M_4_S_U](https://x.com/M_4_S_U), Rivu is [@RivuArts](https://x.com/RivuArts) and Vallkyos is [@Vallkyos](https://x.com/Vallkyos). Thanks for letting me put you in the HUD!
 - **The characters and all the art belong to their owners. Please don't take, edit or repost them without asking first.**
-- Fonts: JetBrains Mono, Inter, Courier Prime, Rubik, Hammersmith One, Lato, Proza Libre, Chakra Petch and Space Grotesk (OFL), Permanent Marker (Apache-2.0).
+- Fonts: JetBrains Mono, Inter, Courier Prime, Rubik, Hammersmith One, Lato, Proza Libre, Chakra Petch, Knewave and Space Grotesk (OFL), Permanent Marker (Apache-2.0).
 - Valve for everything in `base/stock/`.
 
 # License
