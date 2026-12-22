@@ -1,5 +1,5 @@
 WINDASH HUD
-Copyright (c) 2026 UnusualHatter
+Copyright (c) 2026 m3lody_a
 Based on FRAGMENTHUD, Copyright (c) 2024 leadscales
 https://github.com/leadscales/fragmenthud
 
